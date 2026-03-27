@@ -43,8 +43,7 @@ Which zone pairs dominate during Friday rush vs Sunday morning?
 ---
 
 ## Key Findings
-- **Credit card users tip ~25–30%** regardless of hour, but absolute tip amounts spike in early 
-  morning due to longer airport trips
+- **Credit card users tip ~25–30%** regardless of hour, but absolute tip amounts spike at 6:00PM
 - **Airport zones (132, 265) have the highest fare variance**. Same pickup location produces 
   wildly different fares depending on destination
 - **January 1st shows a clear demand dip** followed by a steady climb through mid-January
